@@ -1,0 +1,10 @@
+name: ara5042
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Comics Scriptwriting Chronicler — comics scriptwriting chronicler with timeline, milestones, notes and retrospective (ARA 5042, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5042:
+    main: src/main.cr
